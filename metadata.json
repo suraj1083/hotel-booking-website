@@ -1,0 +1,8 @@
+{
+  "name": "Aurelia Cliffside",
+  "description": "Luxury coastal hotel sanctuary with live suite availability search, guest reservations, and concierge administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
